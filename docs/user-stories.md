@@ -39,3 +39,45 @@ Referensi: Issue #19
 10. Menangani Koneksi Terputus
 Sebagai pengguna, saya ingin mendapatkan pesan yang jelas ketika koneksi terputus agar mengetahui kondisi sistem.
 Referensi: Issue #20
+
+PRIORITAS USER STORIES
+
+1. Login Kasir
+Prioritas: Tinggi
+Alasan: Login diperlukan agar kasir dapat mengakses fitur operasional sistem.
+
+2. Melihat Daftar Menu
+Prioritas: Tinggi
+Alasan: Daftar menu diperlukan untuk mengetahui makanan dan minuman yang dijual.
+
+3. Mencari Menu
+Prioritas: Sedang
+Alasan: Fitur pencarian membantu pengguna menemukan menu dengan lebih cepat.
+
+4. Mencatat Transaksi
+Prioritas: Tinggi
+Alasan: Pencatatan transaksi merupakan proses utama dalam kegiatan penjualan.
+
+5. Membuat Preorder
+Prioritas: Tinggi
+Alasan: Preorder merupakan salah satu fitur utama KantinKita.
+
+6. Melihat Status Pesanan
+Prioritas: Sedang
+Alasan: Mahasiswa membutuhkan informasi perkembangan pesanan.
+
+7. Mengelola Menu
+Prioritas: Tinggi
+Alasan: Pemilik stan perlu memperbarui informasi menu yang dijual.
+
+8. Melihat Laporan Penjualan
+Prioritas: Sedang
+Alasan: Laporan membantu pengelola memantau aktivitas penjualan.
+
+9. Melihat Riwayat Pesanan
+Prioritas: Sedang
+Alasan: Riwayat membantu pengguna mengetahui transaksi sebelumnya.
+
+10. Menangani Koneksi Terputus
+Prioritas: Sedang
+Alasan: Informasi gangguan koneksi membantu pengguna memahami kondisi sistem.
